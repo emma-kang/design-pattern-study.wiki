@@ -5,6 +5,6 @@ Welcome to the design-pattern-study wiki!
 3. Behavioral Design Patterns
 
 
-### Reference
+# Reference
 * Freeman, E., & Freeman, E. (2021). Head first Design Patterns Second Edition. Sebastopol, CA: O'Reilly Media.
 * [Refactoring.guru](https://refactoring.guru/design-patterns)
